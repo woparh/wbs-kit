@@ -88,7 +88,7 @@
 | панель · настройки | открыть панель управления |
 | отмена · закрой | закрыть голосовой ввод |
 
-Фразы перечислены в `electron/voice-commands.js`, проверяются тестом `node tools/test_voice_commands.js`.
+Фразы перечислены в `electron/voice-commands.js`.
 
 ### Умный набор
 
@@ -163,24 +163,6 @@ npm run build          # интерфейс → dist/
 npm start              # сборка + запуск Electron
 ```
 
-Упаковка и артефакты:
-
-```bash
-python tools/release.py            # проверки + сборка + установщик + portable
-python tools/release.py --skip-test
-python tools/build_installer.py    # только установщик → releases/
-python tools/build_portable.py     # только переносная версия → releases/
-```
-
-Проверки:
-
-```bash
-python tools/selftest.py --build
-node tools/cdpall.mjs              # обход всех разделов Hub с отловом ошибок (окно должно быть запущено с --remote-debugging-port=9222)
-python tools/e2e_typing.py
-node tools/test_voice_commands.js  # голосовые команды: фразы, ложные срабатывания
-```
-
 ## Структура
 
 ```
@@ -189,16 +171,14 @@ src/          интерфейс (React + Vite): hub, overlay (рамка + ре
 helper/       C#-хелпер: умный набор, OCR-обвязка, буфер, словари (компилируется в wk-helper.exe)
 installer/    WPF-установщик и переносная версия (C#)
 engine/       whisper.cpp — локальное распознавание речи (бинарники и модель — в релизе)
-server/       серверная часть: приём отчётов (kit_reports) и JSON версий для проверки обновлений
-tools/        сборка, релиз, тесты, снимки через CDP
-docs/         состояние проекта, регламент релизов, скриншоты и видео
+docs/         скриншоты и видеообзор
 ```
 
 Тяжёлое — `ffmpeg`, бинарники whisper и модель распознавания — в репозиторий не входит: они лежат в готовых сборках.
 
 ## Обновления и релизы
 
-Порядок выпуска версии — [docs/RELEASES-GITHUB.md](docs/RELEASES-GITHUB.md). Текущее состояние — [docs/PROJECT_STATE.md](docs/PROJECT_STATE.md).
+Готовые сборки и список изменений — в разделе [Releases](https://github.com/Woparh/wbs-kit/releases/latest).
 
 ## Лицензия
 

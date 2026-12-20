@@ -15,8 +15,14 @@ bin/
 engine/whisper/
 helper/*.exe
 
+# внутренние материалы: в публичный репозиторий не входят
+server/
+tools/
+docs/PROJECT_STATE.md
+docs/ORIGINALS.md
+docs/RELEASES-GITHUB.md
+
 # рабочий мусор
-tools/shots/
 *.log
 *.tmp
 *.bak
