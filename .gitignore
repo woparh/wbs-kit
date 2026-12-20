@@ -1,0 +1,24 @@
+# зависимости
+node_modules/
+__pycache__/
+*.pyc
+
+# результаты сборки (собираются локально, в git не нужны)
+dist/
+out/
+build/
+releases/
+_tmp/
+
+# тяжёлые бинарники и модели: лежат в релизе, не в репозитории
+bin/
+engine/whisper/
+helper/*.exe
+
+# рабочий мусор
+tools/shots/
+*.log
+*.tmp
+*.bak
+Thumbs.db
+desktop.ini
