@@ -23,6 +23,7 @@ docs/ORIGINALS.md
 docs/RELEASES-GITHUB.md
 
 # рабочий мусор
+NUL
 *.log
 *.tmp
 *.bak
