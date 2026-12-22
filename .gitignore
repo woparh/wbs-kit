@@ -29,3 +29,5 @@ NUL
 *.bak
 Thumbs.db
 desktop.ini
+docs/BAGREPORT-SUBDOMAIN.md
+docs/deploy/
