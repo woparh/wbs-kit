@@ -4,7 +4,7 @@
 
 **Everything for your screen, text and voice — in one Windows window.** Area screenshots and screen recording, a markup editor, text recognition, translation, voice input and a "smart typing" engine that fixes keyboard layout.
 
-A [WopBlockStudio](https://wopblockstudio.ru) (WBS) product · version **1.5.0** · Windows 10/11 x64
+A [WopBlockStudio](https://wopblockstudio.ru) (WBS) product · version **1.5.1** · Windows 10/11 x64
 
 [![Download](https://img.shields.io/badge/download-WBS%20Kit-7c5cff?style=for-the-badge&logo=windows)](https://github.com/Woparh/wbs-kit/releases/latest)
 [![License](https://img.shields.io/badge/license-free%20for%20everyone-22d3ee?style=for-the-badge)](#license)

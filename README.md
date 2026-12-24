@@ -4,7 +4,7 @@
 
 **Всё для экрана, текста и голоса — в одном окне на Windows.** Скриншоты и видеозапись области, редактор с пометками, распознавание текста, перевод, голосовой ввод и «умный набор» с автозаменой раскладки.
 
-Продукт [WopBlockStudio](https://wopblockstudio.ru) (WBS) · версия **1.5.0** · Windows 10/11 x64
+Продукт [WopBlockStudio](https://wopblockstudio.ru) (WBS) · версия **1.5.1** · Windows 10/11 x64
 
 [![Скачать](https://img.shields.io/badge/скачать-WBS%20Kit-7c5cff?style=for-the-badge&logo=windows)](https://github.com/Woparh/wbs-kit/releases/latest)
 [![Лицензия](https://img.shields.io/badge/лицензия-бесплатно%20для%20всех-22d3ee?style=for-the-badge)](#лицензия)
