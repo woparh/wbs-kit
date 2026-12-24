@@ -119,9 +119,9 @@ Lives in the tray and closes there too. Configurable: accent palette (Pistachio,
 
 ### Updates
 
-WBS Kit checks **GitHub Releases** of this repository (`Woparh/wbs-kit`) for a newer version. If GitHub is unreachable it falls back to `wopblockstudio.ru`. Checks run on their own: on app start, when the window is opened and every 5 minutes while the app is running (including while in the tray). If a new version is out, you get a notification.
+WBS Kit checks **GitHub Releases** of this repository (`Woparh/wbs-kit`) for a newer version. It reads a light manifest `updates/kit.json` first; if GitHub is unreachable it falls back to `wopblockstudio.ru`. Checks run on their own: on app start, when the window is opened and every 5 minutes while the app is running (including while in the tray). If a new version is out, you get a notification.
 
-When a new version is out, the app opens the **update window** by itself: what's new in the release, what happens next after installing, and **Download 1.5.1**, **Release page**, **Later** buttons. Plus: a "Version … available" strip in "Overview", a green dot on the "About" icon and a system notification. Settings, dictionaries and word lists survive the update.
+The update installs itself, no installer needed: the app downloads only the changed files (usually a couple of megabytes instead of hundreds), verifies the checksum, shows a panel for every step — download, verify, install — then closes, replaces its files and reopens as the new version. After the restart you get an "Update installed" window with what's new. Settings, dictionaries, screenshots and the licence stay intact. Details: [docs/UPDATES.md](docs/UPDATES.md).
 
 ### Crash reports
 
