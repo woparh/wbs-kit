@@ -4,7 +4,7 @@
 
 **Everything for your screen, text and voice — in one Windows window.** Area screenshots and screen recording, a markup editor, text recognition, translation, voice input and a "smart typing" engine that fixes keyboard layout.
 
-A [WopBlockStudio](https://wopblockstudio.ru) (WBS) product · version **1.4.2** · Windows 10/11 x64
+A [WopBlockStudio](https://wopblockstudio.ru) (WBS) product · version **1.4.3** · Windows 10/11 x64
 
 [![Download](https://img.shields.io/badge/download-WBS%20Kit-7c5cff?style=for-the-badge&logo=windows)](https://github.com/Woparh/wbs-kit/releases/latest)
 [![License](https://img.shields.io/badge/license-free%20for%20everyone-22d3ee?style=for-the-badge)](#license)
@@ -132,8 +132,8 @@ Ready builds live in [Releases](https://github.com/Woparh/wbs-kit/releases/lates
 
 | file | what it is |
 |---|---|
-| `WBS-Kit-Setup-1.4.2-x64.exe` | installer: desktop and Start menu shortcuts, uninstall via "Apps & features" |
-| `WBS-Kit-Portable-1.4.2-x64.exe` | portable build: a single file that unpacks into a folder you choose, no installation |
+| `WBS-Kit-Setup-1.4.3-x64.exe` | installer: desktop and Start menu shortcuts, uninstall via "Apps & features" |
+| `WBS-Kit-Portable-1.4.3-x64.exe` | portable build: a single file that unpacks into a folder you choose, no installation |
 
 **Requirements:** Windows 10/11 x64. The installer is ~400 MB; after installation the app takes ~750 MB on disk (it bundles `ffmpeg` and the speech recognition model). The whisper model and `ffmpeg` are already inside the build. OCR uses Windows language components (Russian and English).
 
