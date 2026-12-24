@@ -16,27 +16,22 @@ A [WopBlockStudio](https://wopblockstudio.ru) (WBS) product · version **1.5.1**
 
 ---
 
-## ▶ Video overview
-
-A one-minute tour of the app: [watch `review.mp4` (61 s, no audio)](docs/media/review.mp4)
-
-[![WBS Kit overview video](docs/media/review-poster.webp)](docs/media/review.mp4)
-
 ---
 
 ## Screenshots
 
 | | |
 |-|-|
-| **Overview** — what the app can do and engine status | **Screenshots** — gallery with editor and copy button |
-| ![Overview](docs/screens/01-overview.webp) | ![Screenshots](docs/screens/02-shots.webp) |
+| **Update window** — pops up by itself when a new version is out | **Overview** — what the app can do and engine status |
+| ![Update window](docs/screens/08-update.webp) | ![Overview](docs/screens/01-overview.webp) |
+| **Window video recording** — "Settings → Video → Default source: Window" | **Screenshots** — gallery with editor and copy button |
+| ![Settings → Video](docs/screens/09-windowrec.webp) | ![Screenshots](docs/screens/02-shots.webp) |
 | **Translator** — text and selected fragment | **Smart typing** — layout, typos, custom replacements |
 | ![Translator](docs/screens/03-translator.webp) | ![Smart typing](docs/screens/04-typing.webp) |
 | **What's new** — human-readable changelog | **Settings** — folders, format, video, hotkeys |
 | ![What's new](docs/screens/05-changelog.webp) | ![Settings](docs/screens/06-settings.webp) |
 | **About** — versions, components, updates | |
-
-![About](docs/screens/07-about.webp)
+| ![About](docs/screens/07-about.webp) | |
 
 ---
 
@@ -44,7 +39,7 @@ A one-minute tour of the app: [watch `review.mp4` (61 s, no audio)](docs/media/r
 
 ### Screenshots
 
-- **Area** `Alt+Shift+A` — drag a frame; the editor opens right after you release it.
+- **Area** `Alt+Shift+A` — drag a frame; the editor opens right after you release it. Edges as well as corners can be dragged — even past the window border; `Esc` cancels, the frame freezes the moment you press.
 - **Active window** `Alt+Shift+W`, **whole screen** `Alt+Shift+F`.
 - **Repeat last area** `Alt+Shift+D` — captures the same region again with one key.
 - **PrintScreen** — opens the area frame right away. **Ctrl+Shift+PrintScreen** — window list: screenshot the chosen window or record a video of it. PrintScreen can be taken over from Windows Snipping Tool in "Settings → Hotkeys".
@@ -58,6 +53,14 @@ The "Screenshots" section shows everything in the folder: thumbnails, date and s
 ### Area video recording
 
 `Alt+Shift+R` — select an area and recording starts. Frames are captured by the GPU and encoded as **HEVC (H.265)** — 60 fps by default, a steady stream without drops. In "Settings → Video" you can pick hardware capture, codec (Auto / HEVC / AV1 / H.264), quality (CQ 16–22), minimum resolution (small areas are upscaled to 1080p/2K/4K) and bitrate. The selection frame and the recording panel never get into the picture. The file only appears in the folder when it is fully ready — the clip is written to a temporary `.part` file and renamed once assembled. System audio is recorded, plus the microphone if you want it. Controls: the panel or hotkeys — start `Alt+Shift+S`, pause `Alt+Shift+P`, stop `Alt+Shift+X`.
+
+### Window video recording — no Windows frame
+
+Source **"Window"** (in the source picker before recording or "Settings → Video → Default source") records only the content of the chosen window: no title bar, no minimize/maximize/close buttons, no shadow. Minecraft, a game or a browser end up in the clip exactly as they are.
+
+- Move, maximise or drag the window to another monitor — the frame and the video follow.
+- Minimise the window and recording pauses by itself; bring it back and it continues.
+- While the window is visible on screen frames are captured natively by the GPU (NVENC); if it is covered, window capture takes over.
 
 ### Screenshot editor
 
@@ -118,7 +121,7 @@ Lives in the tray and closes there too. Configurable: accent palette (Pistachio,
 
 WBS Kit checks **GitHub Releases** of this repository (`Woparh/wbs-kit`) for a newer version. If GitHub is unreachable it falls back to `wopblockstudio.ru`. Checks run on their own: on app start, when the window is opened and every 5 minutes while the app is running (including while in the tray). If a new version is out, you get a notification.
 
-When a new version is out: "Overview" shows a "Version … available" strip, the "About" icon gets a green dot, and "About" has **Download** (installer), **Portable** and **Release page** buttons. Settings, dictionaries and word lists survive the update.
+When a new version is out, the app opens the **update window** by itself: what's new in the release, what happens next after installing, and **Download 1.5.1**, **Release page**, **Later** buttons. Plus: a "Version … available" strip in "Overview", a green dot on the "About" icon and a system notification. Settings, dictionaries and word lists survive the update.
 
 ### Crash reports
 
@@ -132,12 +135,12 @@ Ready builds live in [Releases](https://github.com/Woparh/wbs-kit/releases/lates
 
 | file | what it is |
 |---|---|
-| `WBS-Kit-Setup-1.5.0-x64.exe` | installer: desktop and Start menu shortcuts, uninstall via "Apps & features" |
-| `WBS-Kit-Portable-1.5.0-x64.exe` | portable build: a single file that unpacks into a folder you choose, no installation |
+| `WBS-Kit-Setup-1.5.1-x64.exe` | installer: desktop and Start menu shortcuts, uninstall via "Apps & features" |
+| `WBS-Kit-Portable-1.5.1-x64.exe` | portable build: a single file that unpacks into a folder you choose, no installation |
 
 **Requirements:** Windows 10/11 x64. The installer is ~400 MB; after installation the app takes ~750 MB on disk (it bundles `ffmpeg` and the speech recognition model). The whisper model and `ffmpeg` are already inside the build. OCR uses Windows language components (Russian and English).
 
-First launch: the app shows its window, adds a tray icon and suggests setting up hotkeys in "Settings → Hotkeys".
+First launch: a **three-step wizard** — license, interface language and your own hotkeys (if a key is already taken the wizard swaps it with the previous one right away). Until the wizard is done the app stays quiet: no sounds, no autocorrect.
 
 ### Default hotkeys
 
