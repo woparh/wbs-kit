@@ -21,17 +21,17 @@ WBS Kit обновляется сам: приложение спрашивает
 {
   "schema": 1,
   "app": "WBS Kit",
-  "version": "1.5.4",
+  "version": "1.5.5",
   "date": "2026-12-25",
   "notes": "• что нового…",
   "patch": {
-    "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.4/WBS-Kit-Update-1.5.4-from-1.5.3.zip",
+    "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.5/WBS-Kit-Update-1.5.5-from-1.5.4.zip",
     "size": 2500000,
     "sha256": "…",
-    "minFrom": "1.5.3"
+    "minFrom": "1.5.4"
   },
-  "files": { "url": "…/filelist-1.5.4.json", "size": 0, "sha256": "…" },
-  "setup": { "url": "…/WBS-Kit-Setup-1.5.4-x64.exe", "size": 0, "sha256": "…" },
+  "files": { "url": "…/filelist-1.5.5.json", "size": 0, "sha256": "…" },
+  "setup": { "url": "…/WBS-Kit-Setup-1.5.5-x64.exe", "size": 0, "sha256": "…" },
   "portable": { "url": "…", "size": 0, "sha256": "…" }
 }
 ```
@@ -54,7 +54,7 @@ WBS Kit обновляется сам: приложение спрашивает
 - в 1.5.2 и 1.5.3 помощник запускался напрямую как detached-процесс PowerShell и на части сборок Windows
   мог сразу завершиться, не начав работу; начиная с 1.5.4 он запускается через лаунчер `Start-Process`
   и подтверждает готовность файлом `%APPDATA%\wopkit\updates\apply-ready.json`. Поэтому с 1.5.2 и 1.5.3
-  нужен один раз установщик 1.5.4;
+  нужен один раз установщик 1.5.4; начиная с 1.5.4 следующие версии (включая 1.5.5) ставятся по кнопке;
 - архив патча содержит только изменившиеся и новые файлы (`update.json` с `removed` — что удалить,
   `ignored` — что не трогать: оболочка `WBS Kit.exe` весом 250 МБ при той же версии Electron
   и иконке остаётся прежней, потому что в ней меняется только штамп версии в ресурсах, и
