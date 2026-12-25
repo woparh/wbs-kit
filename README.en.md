@@ -4,7 +4,7 @@
 
 **Everything for your screen, text and voice — in one Windows window.** Area screenshots and screen recording, a markup editor, text recognition, translation, voice input and a "smart typing" engine that fixes keyboard layout.
 
-A [WopBlockStudio](https://wopblockstudio.ru) (WBS) product · version **1.5.5** · Windows 10/11 x64
+A [WopBlockStudio](https://wopblockstudio.ru) (WBS) product · version **1.5.6** · Windows 10/11 x64
 
 [![Download](https://img.shields.io/badge/download-WBS%20Kit-7c5cff?style=for-the-badge&logo=windows)](https://github.com/Woparh/wbs-kit/releases/latest)
 [![License](https://img.shields.io/badge/license-free%20for%20everyone-22d3ee?style=for-the-badge)](#license)
@@ -121,7 +121,7 @@ Lives in the tray and closes there too. Configurable: accent palette (Pistachio,
 
 WBS Kit checks **GitHub Releases** of this repository (`Woparh/wbs-kit`) for a newer version. It reads a light manifest `updates/kit.json` first; if GitHub is unreachable it falls back to `wopblockstudio.ru`. Checks run on their own: on app start, when the window is opened and every 5 minutes while the app is running (including while in the tray). If a new version is out, you get a notification.
 
-Starting with version 1.5.2 the update installs itself, no installer needed: the app downloads only the changed files (usually a couple of megabytes instead of hundreds), verifies the checksum, shows a panel for every step — download, verify, install — then closes, replaces its files and reopens as the new version. After the restart you get an "Update installed" window with what's new. Settings, dictionaries, screenshots and the licence stay intact. Version 1.5.3 made it more reliable (SHA-256 checks, rollback on failure, clear error messages), and 1.5.4 fixes the update helper launch — in 1.5.2 and 1.5.3 it might not start on some PCs. So from 1.5.1 and older, as well as from 1.5.2 and 1.5.3, you need the 1.5.4 installer once; starting with 1.5.4 future versions arrive via the button inside the app. Version 1.5.5 is a video recording update (smoother and lighter, a compact panel, a hidden frame) and installs via that button from 1.5.4. Details: [docs/UPDATES.md](docs/UPDATES.md).
+Starting with version 1.5.2 the update installs itself, no installer needed: the app downloads only the changed files (usually a couple of megabytes instead of hundreds), verifies the checksum, shows a panel for every step — download, verify, install — then closes, replaces its files and reopens as the new version. After the restart you get an "Update installed" window with what's new. Settings, dictionaries, screenshots and the licence stay intact. Version 1.5.3 made it more reliable (SHA-256 checks, rollback on failure, clear error messages), and 1.5.4 fixes the update helper launch — in 1.5.2 and 1.5.3 it might not start on some PCs. So from 1.5.1 and older, as well as from 1.5.2 and 1.5.3, you need the 1.5.4 installer once; starting with 1.5.4 future versions arrive via the button inside the app. Version 1.5.5 is a video recording update (smoother and lighter, a compact panel, a hidden frame) and installs via that button from 1.5.4. Version 1.5.6 records only the chosen window via Windows Graphics Capture (no other windows, notifications or taskbar) and brings a reliable window picker. Details: [docs/UPDATES.md](docs/UPDATES.md).
 
 ### Crash reports
 
@@ -135,8 +135,8 @@ Ready builds live in [Releases](https://github.com/Woparh/wbs-kit/releases/lates
 
 | file | what it is |
 |---|---|
-| `WBS-Kit-Setup-1.5.5-x64.exe` | installer: desktop and Start menu shortcuts, uninstall via "Apps & features" |
-| `WBS-Kit-Portable-1.5.5-x64.exe` | portable build: a single file that unpacks into a folder you choose, no installation |
+| `WBS-Kit-Setup-1.5.6-x64.exe` | installer: desktop and Start menu shortcuts, uninstall via "Apps & features" |
+| `WBS-Kit-Portable-1.5.6-x64.exe` | portable build: a single file that unpacks into a folder you choose, no installation |
 
 **Requirements:** Windows 10/11 x64. The installer is ~400 MB; after installation the app takes ~750 MB on disk (it bundles `ffmpeg` and the speech recognition model). The whisper model and `ffmpeg` are already inside the build. OCR uses Windows language components (Russian and English).
 
