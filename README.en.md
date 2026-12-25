@@ -56,11 +56,11 @@ The "Screenshots" section shows everything in the folder: thumbnails, date and s
 
 ### Window video recording — no Windows frame
 
-Source **"Window"** (in the source picker before recording or "Settings → Video → Default source") records only the content of the chosen window: no title bar, no minimize/maximize/close buttons, no shadow. Minecraft, a game or a browser end up in the clip exactly as they are.
+Source **"Window"** (in the source picker before recording or "Settings → Video → Default source") records only the content of the chosen window via Windows Graphics Capture: no title bar, no minimize/maximize/close buttons, no taskbar and no shadow. Minecraft, a game or a browser end up in the clip exactly as they are.
 
-- Move, maximise or drag the window to another monitor — the frame and the video follow.
+- Only the chosen window gets into the frame: other windows, pop-up notifications and overlays are never recorded, even when the window is covered or in the background.
+- Move, maximise or drag the window to another monitor — the frame and the video follow; frames are encoded in hardware (NVENC / QSV / AMF) through the same pipeline as screen recording.
 - Minimise the window and recording pauses by itself; bring it back and it continues.
-- While the window is visible on screen frames are captured natively by the GPU (NVENC); if it is covered, window capture takes over.
 
 ### Screenshot editor
 
