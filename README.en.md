@@ -98,7 +98,7 @@ A separate section: source text on the left, translation on the right, direction
 | панель · настройки | open the control hub |
 | отмена · закрой | close voice input |
 
-The phrases live in `electron/voice-commands.js`.
+Voice phrases are built into the app; the main ones are listed above.
 
 ### Smart typing
 

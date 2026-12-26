@@ -1,33 +1,7 @@
-# зависимости
-node_modules/
-__pycache__/
-*.pyc
-
-# результаты сборки (собираются локально, в git не нужны)
-dist/
-out/
-build/
-releases/
+# служебные файлы
 _tmp/
-
-# тяжёлые бинарники и модели: лежат в релизе, не в репозитории
-bin/
-engine/whisper/
-helper/*.exe
-
-# внутренние материалы: в публичный репозиторий не входят
-server/
-tools/
-docs/PROJECT_STATE.md
-docs/ORIGINALS.md
-docs/RELEASES-GITHUB.md
-
-# рабочий мусор
-NUL
 *.log
 *.tmp
 *.bak
 Thumbs.db
 desktop.ini
-docs/BAGREPORT-SUBDOMAIN.md
-docs/deploy/

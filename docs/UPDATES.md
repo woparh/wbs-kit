@@ -79,12 +79,11 @@ WBS Kit обновляется сам: приложение спрашивает
 
 Манифест `updates/kit.json` живёт в ветке `main` и обновляется вместе с версией.
 
-## Как выпустить новую версию
+## Как выходит новая версия
 
-1. Поднять версию в `package.json` и добавить запись в `src/data/changelog.js` (сверху списка).
-2. `python tools/release.py` — самотест, сборка интерфейса, упаковка, установщик, portable.
-3. `python tools/make_update.py all` — снимок сборки, патч от прошлого снимка, `updates/kit.json`, проверка.
-4. Закоммитить и запушить `main` (вместе с `updates/kit.json`).
-5. Создать релиз на GitHub: тег `v<ver>`, приложить установщик, portable, zip-патч и `filelist-<ver>.json`.
-6. Убедиться, что `https://raw.githubusercontent.com/woparh/wbs-kit/main/updates/kit.json` отдаёт новую версию,
-   а sha256 патча совпадает с файлом в релизе.
+1. Новая версия собирается, проходит самотест и проверку обновления с предыдущей версии.
+2. Для неё готовятся снимок сборки, патч от прошлой версии, `updates/kit.json` и проверка совпадения.
+3. Обновлённый `updates/kit.json` попадает в ветку `main`, а на GitHub публикуется релиз с тегом `v<ver>`:
+   установщик, portable, zip-патч и `filelist-<ver>.json`.
+4. После публикации проверяется, что `https://raw.githubusercontent.com/woparh/wbs-kit/main/updates/kit.json`
+   отдаёт новую версию, а sha256 патча совпадает с файлом в релизе.
