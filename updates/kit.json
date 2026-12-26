@@ -1,28 +1,28 @@
 {
  "schema": 1,
  "app": "WBS Kit",
- "version": "1.5.6",
+ "version": "1.5.7",
  "date": "2026-12-26",
- "notes": "• Запись окна теперь снимает только само окно: чужие окна, всплывающие уведомления, панель задач и заголовок в кадр не попадают, даже если выбранное окно перекрыто или не на переднем плане.\n• Окно свернули — запись сама встаёт на паузу и продолжается после возврата; при изменении размера или развороте окна запись подстраивается под новую область. Перенос окна на другой монитор запись не прерывает.\n• В окне выбора источника список окон загружается сразу при открытии записи в режиме окна — развёрнутый Minecraft и другие окна видны в списке без ручного обновления.",
+ "notes": "• Из сборки убрано всё лишнее: dev-зависимости, исходники, служебные файлы и старые копии — в папке программы осталось только необходимое для работы, установщик и обновления стали легче.\n• Список окон при записи теперь догружается сам: если при первом открытии окно (например, развёрнутый Minecraft) не успело появиться, оно подтянется автоматически — нажимать «обновить» вручную не нужно.",
  "patch": {
-  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.6/WBS-Kit-Update-1.5.6-from-1.5.5.zip",
-  "size": 6484120,
-  "sha256": "3b3f9e3621b493c6aa72bf2826eb329b25c179f45ea1e5efc452ad267e0aaf07",
-  "minFrom": "1.5.5"
+  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.7/WBS-Kit-Update-1.5.7-from-1.5.6.zip",
+  "size": 76072,
+  "sha256": "71c3fdb27268ad240c8ff9edd6c4559eae83abfac927d095f25a8fecd06367d7",
+  "minFrom": "1.5.6"
  },
  "files": {
-  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.6/filelist-1.5.6.json",
-  "size": 911776,
-  "sha256": "65a57c491c6e095950cf6655f4af888a48b218c82f8eeec4a5dcf467994efeae"
+  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.7/filelist-1.5.7.json",
+  "size": 18732,
+  "sha256": "b46f3ef63f72b2e602e49545e05ea832b228d9b13578f8b06d57c403dcc420ce"
  },
  "setup": {
-  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.6/WBS-Kit-Setup-1.5.6-x64.exe",
-  "size": 424611934,
-  "sha256": "13365aff6103dfd223188baf491a26b788dee81358ac5d3c820bf4c778d72776"
+  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.7/WBS-Kit-Setup-1.5.7-x64.exe",
+  "size": 412354324,
+  "sha256": "892b34edad868864afc3ed25457ccf6e7a39b061e3805f4bf0b65fb85eb8ef00"
  },
  "portable": {
-  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.6/WBS-Kit-Portable-1.5.6-x64.exe",
-  "size": 424347240,
-  "sha256": "d5f0e214efe1a43504345ec4a905435aeaede0555bef5c6a5d7404ef367c4d37"
+  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.7/WBS-Kit-Portable-1.5.7-x64.exe",
+  "size": 412095764,
+  "sha256": "4aa81c758b23121d560c2985a6df573c3a7294ce4dd3ef540f061814b2917a3d"
  }
 }
