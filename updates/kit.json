@@ -1,28 +1,28 @@
 {
  "schema": 1,
  "app": "WBS Kit",
- "version": "1.5.10",
+ "version": "1.5.11",
  "date": "2026-12-28",
- "notes": "• PrintScreen снова открывает выбор области: рамка выделения появляется поверх экрана, а снимок можно поправить в редакторе аннотаций.\n• Если область уже выделяли раньше, при следующем нажатии PrintScreen она показывается сразу — её можно подвинуть, потянуть за края или подтвердить клавишей Enter либо двойным кликом.\n• Нарисовали новую рамку — редактор открывается сразу после отпускания кнопки мыши, без дополнительного подтверждения Enter. Повтор последней области без рамки остался на Alt+Shift+D.",
+ "notes": "• После выбора области и открытия редактора рамку больше не нужно рисовать заново: потяните плашку с размером у рамки — область с редактором поедет вместе с уже нарисованными пометками.\n• Тяните за любую из восьми ручек или за край снаружи рамки — область увеличится или уменьшится, а холст сразу покажет нужный кусок снимка. Пригодится, если в кадр попало лишнее или не хватило места для пометки.\n• В «Выделить и переместить» (V) протяжка по пустому месту тоже двигает область, а короткий клик просто снимает выделение. Ещё можно зажать Space и тащить внутри области или потянуть её средней кнопкой мыши.\n• Сохранение и копирование берут новую область: файл получается нужного размера, а повторный PrintScreen показывает её же.",
  "patch": {
-  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.10/WBS-Kit-Update-1.5.10-from-1.5.9.zip",
-  "size": 243867,
-  "sha256": "8e9424dac6dfd22530131834dd48752c82f5356e4a290c8cd3b79c8747694c97",
-  "minFrom": "1.5.9"
+  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.11/WBS-Kit-Update-1.5.11-from-1.5.10.zip",
+  "size": 193324,
+  "sha256": "7df3db9833cea7de72bef9631526be260ed17b6bd0c9a9ba90223e3e7ca6ff6e",
+  "minFrom": "1.5.10"
  },
  "files": {
-  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.10/filelist-1.5.10.json",
+  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.11/filelist-1.5.11.json",
   "size": 18733,
-  "sha256": "57363bb4db8eaeceaa5504ccc5486abdf9f2ebc3ae0e72aa0241a83ef11273d2"
+  "sha256": "d19ec301e7cb547b0e960455f6d4f80d5681a9c787807172db793265f51f9b9d"
  },
  "setup": {
-  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.10/WBS-Kit-Setup-1.5.10-x64.exe",
-  "size": 412362429,
-  "sha256": "5162cdbb436a633cd67760dedca14dd53220eda9535c78cb0fdb63dc9fe8eb84"
+  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.11/WBS-Kit-Setup-1.5.11-x64.exe",
+  "size": 412364685,
+  "sha256": "1e911d1e40883ad008aaaf28831bc013f724a7b7b322341cf3025e4e55c115b0"
  },
  "portable": {
-  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.10/WBS-Kit-Portable-1.5.10-x64.exe",
-  "size": 412103869,
-  "sha256": "e25b63aa29ea3ad81ab7886f889141878ce0d0288862f222ae5c5e5134c8c1fc"
+  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.11/WBS-Kit-Portable-1.5.11-x64.exe",
+  "size": 412106125,
+  "sha256": "a1e10fe2882a9956d5d27929891f002d651beba5fb1d9030cef869ec8127d87a"
  }
 }
