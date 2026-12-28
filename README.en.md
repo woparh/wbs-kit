@@ -1,39 +1,51 @@
-# WBS Kit
+<p align="center">
+  <img src="docs/icon.png" width="96" alt="WBS Kit">
+</p>
 
-[Русский](README.md) · **English**
+<h1 align="center">WBS Kit</h1>
 
-**Everything for your screen, text and voice — in one Windows window.** Area screenshots and screen recording, a markup editor, text recognition, translation, voice input and a "smart typing" engine that fixes keyboard layout.
+<p align="center">
+  <b>Screenshots, screen recording, text and voice — in one Windows window.</b><br>
+  Screenshot editor with markup, text recognition, translation, voice input and smart typing.<br>
+  <sub>A <a href="https://wopblockstudio.ru">WopBlockStudio</a> (WBS) product · version 1.5.7</sub>
+</p>
 
-A [WopBlockStudio](https://wopblockstudio.ru) (WBS) product · version **1.5.7** · Windows 10/11 x64
+<p align="center">
+  <a href="README.md">Русский</a> · <b>English</b>
+</p>
 
-[![Download](https://img.shields.io/badge/download-WBS%20Kit-7c5cff?style=for-the-badge&logo=windows)](https://github.com/Woparh/wbs-kit/releases/latest)
-[![License](https://img.shields.io/badge/license-free%20for%20everyone-22d3ee?style=for-the-badge)](#license)
-[![Status](https://img.shields.io/badge/status-beta-ffb020?style=for-the-badge)](#beta-testing-and-feedback)
+<p align="center">
+  <a href="https://github.com/woparh/wbs-kit/releases/latest"><img alt="Download WBS Kit" src="https://img.shields.io/badge/download-WBS%20Kit-7655c6?style=for-the-badge&logo=windows&logoColor=white"></a>
+  <a href="#installation"><img alt="Windows 10/11 x64" src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-22d3ee?style=for-the-badge&logo=windows&logoColor=0a0e1e"></a>
+  <a href="#license"><img alt="License: free" src="https://img.shields.io/badge/license-free-b29aff?style=for-the-badge&logo=opensourceinitiative&logoColor=0a0e1e"></a>
+  <a href="#beta-testing-and-feedback"><img alt="Status: beta" src="https://img.shields.io/badge/status-beta--testing-ffb020?style=for-the-badge"></a>
+</p>
+
+<p align="center">
+  <img src="docs/hero.webp" alt="WBS Kit: overview, screenshots and translator" width="100%">
+</p>
 
 > [!IMPORTANT]
-> **The app is in beta testing.** Everything essential already works, but some rough edges may still break — especially after Windows updates.
+> **WBS Kit is in beta testing.** Everything essential already works, but some rough edges may still break — especially after Windows updates.
 > Found a bug or have an idea? [Tell us](#beta-testing-and-feedback) — it really helps.
-
----
-
----
 
 ## Screenshots
 
-| | |
-|-|-|
-| **Update window** — pops up by itself when a new version is out | **Overview** — what the app can do and engine status |
-| ![Update window](docs/screens/08-update.webp) | ![Overview](docs/screens/01-overview.webp) |
-| **Window video recording** — "Settings → Video → Default source: Window" | **Screenshots** — gallery with editor and copy button |
-| ![Settings → Video](docs/screens/09-windowrec.webp) | ![Screenshots](docs/screens/02-shots.webp) |
-| **Translator** — text and selected fragment | **Smart typing** — layout, typos, custom replacements |
-| ![Translator](docs/screens/03-translator.webp) | ![Smart typing](docs/screens/04-typing.webp) |
-| **What's new** — human-readable changelog | **Settings** — folders, format, video, hotkeys |
-| ![What's new](docs/screens/05-changelog.webp) | ![Settings](docs/screens/06-settings.webp) |
-| **About** — versions, components, updates | |
-| ![About](docs/screens/07-about.webp) | |
+| **Overview** — what the app can do and engine status | **Screenshots** — gallery with editor and copy button |
+|:---:|:---:|
+| ![Overview](docs/screens/01-overview.webp) | ![Screenshots](docs/screens/02-shots.webp) |
 
----
+| **Window video recording** — "Settings → Video → Default source: Window" | **Translator** — text and selected fragment |
+|:---:|:---:|
+| ![Window video recording](docs/screens/09-windowrec.webp) | ![Translator](docs/screens/03-translator.webp) |
+
+| **Smart typing** — layout, typos, custom replacements | **What's new** — human-readable changelog |
+|:---:|:---:|
+| ![Smart typing](docs/screens/04-typing.webp) | ![What's new](docs/screens/05-changelog.webp) |
+
+| **About** — versions, components, updates | **Update window** — pops up by itself when a new version is out |
+|:---:|:---:|
+| ![About](docs/screens/07-about.webp) | ![Update window](docs/screens/08-update.webp) |
 
 ## What it does
 
@@ -52,7 +64,14 @@ The "Screenshots" section shows everything in the folder: thumbnails, date and s
 
 ### Area video recording
 
-`Alt+Shift+R` — select an area and recording starts. Frames are captured by the GPU with headroom in frame rate and no extra repeats, and encoded as **HEVC (H.265)** — 60 fps by default, a smooth stream without stutters. In "Settings → Video" you can pick hardware capture, codec (Auto / HEVC / AV1 / H.264), quality (CQ 16–22), minimum resolution (by default the clip is recorded as is, without upscaling; if you want, small areas can be upscaled to 1080p/2K/4K) and bitrate. During recording only a compact control panel stays on screen — pause, stop and timer; its buttons do not steal focus from the active window. The area frame is hidden by default and appears when you hover over its edge, and you can move the area by the size badge. The frame and panel never get into the picture. The file only appears in the folder when it is fully ready — the clip is written to a temporary `.part` file and renamed once assembled. System audio is recorded, plus the microphone if you want it. Audio stays in sync with video before and after pauses; short sounds mark start and stop and never get into the recording. You can drag the compact control panel — its position is remembered. In "Settings → Video" you can enable a mini pill (a 44×44 dot that expands on hover) and keep the frame always visible as a thin line. The start panel for choosing the area is more compact and fits on one row even at 1366×768. Controls: the panel or hotkeys — start `Alt+Shift+S`, pause `Alt+Shift+P`, stop `Alt+Shift+X`.
+`Alt+Shift+R` — select an area and recording starts. Frames are captured by the GPU with headroom in frame rate and no extra repeats, and encoded as **HEVC (H.265)** — 60 fps by default, a smooth stream without stutters.
+
+- **Settings** ("Settings → Video"): hardware capture, codec (Auto / HEVC / AV1 / H.264), quality (CQ 16–22), minimum resolution (by default the clip is recorded as is, without upscaling; if you want, small areas can be upscaled to 1080p/2K/4K) and bitrate.
+- **Control panel** — compact: pause, stop and timer; its buttons do not steal focus from the active window. You can drag the panel — its position is remembered; a mini pill is available too (a 44×44 dot that expands on hover).
+- **Area frame** is hidden by default and appears when you hover over its edge, and you can move the area by the size badge. In "Settings → Video" the frame can stay always visible as a thin line. The start panel for choosing the area fits on one row even at 1366×768.
+- **Never in the picture:** the frame and the panel. The file only appears in the folder when it is fully ready — the clip is written to a temporary `.part` file and renamed once assembled.
+- **Audio** — system sound and, optionally, the microphone. It stays in sync with video before and after pauses; short sounds mark start and stop and never get into the recording.
+- **Hotkeys:** start `Alt+Shift+S`, pause `Alt+Shift+P`, stop `Alt+Shift+X`.
 
 ### Window video recording — no Windows frame
 
@@ -119,7 +138,7 @@ Lives in the tray and closes there too. Configurable: accent palette (Pistachio,
 
 ### Updates
 
-WBS Kit checks **GitHub Releases** of this repository (`Woparh/wbs-kit`) for a newer version. It reads a light manifest `updates/kit.json` first; if GitHub is unreachable it falls back to `wopblockstudio.ru`. Checks run on their own: on app start, when the window is opened and every 5 minutes while the app is running (including while in the tray). If a new version is out, you get a notification.
+WBS Kit checks **GitHub Releases** of the `woparh/wbs-kit` repository for a newer version. It reads a light manifest `updates/kit.json` first; if GitHub is unreachable it falls back to `wopblockstudio.ru`. Checks run on their own: on app start, when the window is opened and every 5 minutes while the app is running (including while in the tray). If a new version is out, you get a notification.
 
 Starting with version 1.5.2 the update installs itself, no installer needed: the app downloads only the changed files (usually a couple of megabytes instead of hundreds), verifies the checksum, shows a panel for every step — download, verify, install — then closes, replaces its files and reopens as the new version. After the restart you get an "Update installed" window with what's new. Settings, dictionaries, screenshots and the licence stay intact. Version 1.5.3 made it more reliable (SHA-256 checks, rollback on failure, clear error messages), and 1.5.4 fixes the update helper launch — in 1.5.2 and 1.5.3 it might not start on some PCs. So from 1.5.1 and older, as well as from 1.5.2 and 1.5.3, you need the 1.5.4 installer once; starting with 1.5.4 future versions arrive via the button inside the app. Version 1.5.5 is a video recording update (smoother and lighter, a compact panel, a hidden frame) and installs via that button from 1.5.4. Version 1.5.6 records only the chosen window via Windows Graphics Capture (no other windows, notifications or taskbar) and brings a reliable window picker. Version 1.5.7 is a slimmer build without unnecessary files and with automatic window-list reload. Details: [docs/UPDATES.md](docs/UPDATES.md).
 
@@ -127,11 +146,9 @@ Starting with version 1.5.2 the update installs itself, no installer needed: the
 
 In "Settings → Diagnostics" you can turn technical crash reports on or off (on by default) and view the log. Only failure details are sent: what broke, the stack trace and the version. **Never collected:** screen images, screen recordings, clipboard contents, OCR or translator text, file names and paths, addresses and accounts. Turn it off and everything collected is erased immediately.
 
----
-
 ## Installation
 
-Ready builds live in [Releases](https://github.com/Woparh/wbs-kit/releases/latest):
+Ready builds live in [Releases](https://github.com/woparh/wbs-kit/releases/latest):
 
 | file | what it is |
 |---|---|
@@ -162,31 +179,34 @@ First launch: a **three-step wizard** — license, interface language and your o
 
 All keys are changed in settings: click a field and press the combination you want.
 
----
-
 ## What is in this repository
 
-Only information and updates live here: the app description, screenshots, [changelog](CHANGELOG.md), [update rules](docs/UPDATES.md) and the `updates/kit.json` manifest. Source code and heavy components (`ffmpeg`, whisper, the speech model, dictionaries) are not in the public repository — everything needed is already inside the ready builds.
+> [!NOTE]
+> **Only information and updates live here.** Source code and heavy components (`ffmpeg`, whisper, the speech model, dictionaries) are not in the public repository — everything needed is already inside the ready builds.
+
+- [CHANGELOG.md](CHANGELOG.md) — what changed from version to version
+- [docs/UPDATES.md](docs/UPDATES.md) — how auto-updates work and how a version is released
+- [`updates/kit.json`](updates/kit.json) — update manifest
+- [docs/screens](docs/screens) — app screenshots
+- [LICENSE.txt](LICENSE.txt) — license agreement
 
 ## Releases and updates
 
-Ready builds and the changelog live in [Releases](https://github.com/Woparh/wbs-kit/releases/latest).
+Ready builds and the changelog live in [Releases](https://github.com/woparh/wbs-kit/releases/latest). How auto-updates work — in [docs/UPDATES.md](docs/UPDATES.md).
 
 ## Beta testing and feedback
 
 WBS Kit is in **beta testing** right now: we keep adding features and fixing what breaks. If something is wrong — write to us, we read everything.
 
-- **Found a bug or have a suggestion** — [GitHub Issues](https://github.com/Woparh/wbs-kit/issues) (best with your version from "About" and what you were doing)
+- **Found a bug or have a suggestion** — [GitHub Issues](https://github.com/woparh/wbs-kit/issues) (best with your version from "About" and what you were doing)
 - **Telegram** — [@woparh_official](https://t.me/woparh_official)
-- **Discord** — [discord.gg/woparh](https://discord.gg/woparh)
-- **VK** — [vk.com/woparh_official](https://vk.com/woparh_official)
+- **Channel chat** — [@wopblockstudio_chat](https://t.me/wopblockstudio_chat)
 - **YouTube** — [@woparh](https://www.youtube.com/@woparh)
 
-What helps in a report: what you clicked, what you expected, what actually happened, the app and Windows version, a screenshot or a short video.
+> [!TIP]
+> What helps in a report: what you clicked, what you expected, what actually happened, the app and Windows version, a screenshot or a short video.
 
 Crash reports can also be sent automatically — the switch is in "Settings → Diagnostics".
-
----
 
 ## License
 
@@ -194,4 +214,6 @@ The app is distributed under the WopBlockStudio license agreement — full text 
 Use is free, including commercial use; resale, renaming and claiming it as your own product are prohibited.
 The source code is not published in the public repository; usage rights are defined by the agreement.
 
-© 2026 WopBlockStudio (WBS) · https://wopblockstudio.ru
+<p align="center">
+  <sub>© 2026 WopBlockStudio (WBS) · <a href="https://wopblockstudio.ru">wopblockstudio.ru</a></sub>
+</p>
