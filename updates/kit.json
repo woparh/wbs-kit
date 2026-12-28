@@ -1,28 +1,28 @@
 {
  "schema": 1,
  "app": "WBS Kit",
- "version": "1.5.8",
+ "version": "1.5.9",
  "date": "2026-12-28",
- "notes": "• В «Настройки → Оформление» появился режим WBSGlass: включите тумблер — и окно станет по-настоящему прозрачным. Сквозь него видно рабочий стол и другие окна, а панели остаются плотными, поэтому текст и кнопки читаются без напряжения.\n• Окно теперь скруглено (20 px), а кромка панелей получила мягкое преломление, силу которого можно настроить ползунком.\n• Пять ползунков и два переключателя в «Оформлении»: мороз (сила размытия), оттенок, преломление по краям, насыщенность и заливка поверхности, плоская кромка и пауза анимаций. Сброс возвращает значения по умолчанию, режим при этом остаётся включённым.\n• Режим выключен по умолчанию — без него WBS Kit выглядит как раньше. Если настройки стекла уже были включены в прошлой версии, они перенесутся автоматически.\n• В баннере GitHub первым теперь стоит логотип — как и положено ссылке на репозиторий.",
+ "notes": "• PrintScreen теперь сразу снимает весь экран: файл сохраняется в папку, а снимок копируется в буфер. Рамка и редактор не открываются, Enter нажимать не нужно.\n• Снимок работает и тогда, когда окно WBS Kit закрыто и программа осталась в трее: горячая клавиша живёт в фоне и не зависит от открытого окна.\n• Снимок области остался на Alt+Shift+A, весь экран в редакторе — на Alt+Shift+F. Подписи в настройках и мастере первого запуска обновлены.",
  "patch": {
-  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.8/WBS-Kit-Update-1.5.8-from-1.5.7.zip",
-  "size": 260231,
-  "sha256": "65e3b4eb83e50057c112e57a72cf2e46106d91a82af22f61e0670e7ca991a660",
-  "minFrom": "1.5.7"
+  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.9/WBS-Kit-Update-1.5.9-from-1.5.8.zip",
+  "size": 242832,
+  "sha256": "ee89211d815ebc942e3c52a435b42d0b40ee554032cca957bfcce46a1d3d254d",
+  "minFrom": "1.5.8"
  },
  "files": {
-  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.8/filelist-1.5.8.json",
+  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.9/filelist-1.5.9.json",
   "size": 18732,
-  "sha256": "2eba1c1ec41da47d4c49c10bb13198359a34e216b1f3f066d3d8529f11804468"
+  "sha256": "7340bd000825da8024cd94b85c0ee20af83af4f35c0920c02338121a9eb8a4c9"
  },
  "setup": {
-  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.8/WBS-Kit-Setup-1.5.8-x64.exe",
-  "size": 412360794,
-  "sha256": "5595902dd6b1dd971f7dfce2e9ef0c72dbbf11ea44494b4479f92ef8449de80d"
+  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.9/WBS-Kit-Setup-1.5.9-x64.exe",
+  "size": 412361409,
+  "sha256": "b89d82477e76ac649f1049267a7d0dbd76aeb66efcf979f5d09b71c3e6def6c7"
  },
  "portable": {
-  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.8/WBS-Kit-Portable-1.5.8-x64.exe",
-  "size": 412102234,
-  "sha256": "a3766754b20c45390c4faf25e4204762cb5b617cfb5f96f331c6e56ae2360570"
+  "url": "https://github.com/woparh/wbs-kit/releases/download/v1.5.9/WBS-Kit-Portable-1.5.9-x64.exe",
+  "size": 412102849,
+  "sha256": "7624f89ace2094310335d1489e3c89624f90d2a6921079da6280bfd5824abd83"
  }
 }
